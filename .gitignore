@@ -1,0 +1,14 @@
+# Sensitive credentials
+credentials.json
+token.json
+.env
+
+# Environment and Bytecode
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Logs
+*.log
